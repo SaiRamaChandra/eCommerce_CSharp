@@ -1,0 +1,38 @@
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\bin\Debug\FinalProject.exe.config
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\bin\Debug\FinalProject.exe
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\bin\Debug\FinalProject.pdb
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.AssemblyReference.cache
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.MainForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.Properties.Resources.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.GenerateResource.cache
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.CoreCompileInputs.cache
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.exe
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.pdb
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.exe.config
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.AboutForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.InsertForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.ItemsForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\bin\Debug\Ecomerce.mdf
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\bin\Debug\Ecomerce_log.ldf
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.DeleteForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.UpdateForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\Updated Labs\FinalProject\FinalProject\obj\Debug\FinalProject.BuyForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\bin\Debug\Ecomerce.mdf
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\bin\Debug\Ecomerce_log.ldf
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\bin\Debug\FinalProject.exe.config
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\bin\Debug\FinalProject.exe
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\bin\Debug\FinalProject.pdb
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.AssemblyReference.cache
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.exe.config
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.AboutForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.BuyForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.DeleteForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.InsertForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.ItemsForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.MainForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.Properties.Resources.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.UpdateForm.resources
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.GenerateResource.cache
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.csproj.CoreCompileInputs.cache
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.exe
+C:\Users\srcr2\OneDrive\Desktop\CIS\Fall 2025\C#\FinalProject\FinalProject\obj\Debug\FinalProject.pdb
